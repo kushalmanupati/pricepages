@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAPL Stock Price Today | Buy Apple Inc. Shares in Singapore | Syfe</title>
+    <meta name="description" content="Get the live Apple Inc. (AAPL) stock price, historical charts, and key financial stats. Learn how to invest in AAPL with low fees on Syfe.">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.syfe.com/en-sg" },
+            { "@type": "ListItem", "position": 2, "name": "US Stocks", "item": "https://www.syfe.com/en-sg/stocks" },
+            { "@type": "ListItem", "position": 3, "name": "Technology", "item": "https://www.syfe.com/en-sg/stocks/technology" },
+            { "@type": "ListItem", "position": 4, "name": "Apple Inc. (AAPL)" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Apple (AAPL) pay dividends?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, Apple pays a quarterly cash dividend to its shareholders. The current dividend yield is approximately 0.55%."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I buy fractional shares of Apple on Syfe?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, Syfe allows you to buy fractional shares of US stocks, including Apple. You can start investing in AAPL with as little as $1 USD."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* Base Styles simulating a clean, modern Fintech App */
+        :root {
+            --primary-blue: #0052FF;
+            --positive-green: #00B15D;
+            --text-dark: #1A1A1A;
+            --text-gray: #666666;
+            --bg-light: #F7F9FA;
+            --border-color: #E5E7EB;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header, footer {
+            background-color: var(--bg-light);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .breadcrumbs {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+            margin-bottom: 20px;
+        }
+        .hero-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .price-block h1 {
+            margin: 0 0 5px 0;
+            font-size: 2rem;
+        }
+        .live-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+        .price-change {
+            color: var(--positive-green);
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+        .timestamp {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+        }
+        .cta-buttons button {
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: white;
+            margin-right: 10px;
+        }
+        .btn-secondary {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            border: 1px solid var(--border-color) !important;
+        }
+        .chart-placeholder {
+            background-color: var(--bg-light);
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            color: var(--text-gray);
+            border: 1px solid var(--border-color);
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        .stat-item {
+            background: var(--bg-light);
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-gray);
+        }
+        .stat-value {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            border-bottom: 2px solid var(--primary-blue);
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+        .steps-list {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+        .steps-list li {
+            margin-bottom: 10px;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-question {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .trending-links a {
+            display: inline-block;
+            margin-right: 15px;
+            color: var(--primary-blue);
+            text-decoration: none;
+            background: var(--bg-light);
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <strong>Syfe Mockup Header</strong>
+    </header>
+
+    <main class="container">
+        
+        <nav class="breadcrumbs" aria-label="breadcrumb">
+            Home > US Stocks > Technology > <strong>Apple Inc. (AAPL)</strong>
+        </nav>
+
+        <section class="hero-section">
+            <div class="price-block">
+                <h1>Apple Inc. (AAPL)</h1>
+                <div class="live-price">$173.50</div>
+                <div class="price-change">+$2.15 (1.25%) Today</div>
+                <div class="timestamp">Market Open • Last Updated: <time datetime="2026-03-05T15:30:00+08:00">March 5, 2026, 3:30 PM SGT</time></div>
+            </div>
+            <div class="cta-buttons">
+                <button class="btn-primary">Buy AAPL</button>
+                <button class="btn-secondary">Add to Watchlist</button>
+            </div>
+        </section>
+
+        <section>
+            <div class="chart-placeholder">
+                [ Interactive Chart Component Rendered Here via API ]
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item"><div class="stat-label">Market Cap</div><div class="stat-value">$2.7T</div></div>
+                <div class="stat-item"><div class="stat-label">P/E Ratio</div><div class="stat-value">28.5</div></div>
+                <div class="stat-item"><div class="stat-label">Dividend Yield</div><div class="stat-value">0.55%</div></div>
+                <div class="stat-item"><div class="stat-label">52-Wk High</div><div class="stat-value">$198.23</div></div>
+                <div class="stat-item"><div class="stat-label">52-Wk Low</div><div class="stat-value">$141.32</div></div>
+                <div class="stat-item"><div class="stat-label">Volume</div><div class="stat-value">54.2M</div></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>What is Apple Inc. (AAPL)?</h2>
+            <p>Apple Inc. is an American multinational technology company headquartered in Cupertino, California. It designs, manufactures, and sells consumer electronics, software, and online services. Apple is known for its flagship products, including the iPhone, iPad, Mac computers, and the Apple Watch.</p>
+            
+            <h3>What sector does AAPL belong to?</h3>
+            <p>Apple operates in the <strong>Technology sector</strong>, specifically within the Consumer Electronics industry.</p>
+        </section>
+
+        <section>
+            <h2>How to Buy Apple (AAPL) Stock in Singapore</h2>
+            <ol class="steps-list">
+                <li><strong>Download the Syfe App:</strong> Register for an account and verify your identity via Singpass in minutes.</li>
+                <li><strong>Fund your account:</strong> Transfer SGD or USD into your Syfe Trade account with zero deposit fees.</li>
+                <li><strong>Search for AAPL:</strong> Find Apple Inc. under US Stocks and tap 'Buy'.</li>
+                <li><strong>Execute your trade:</strong> Buy whole shares or fractional shares starting from just $1.</li>
+            </ol>
+            <button class="btn-primary" style="margin-top: 10px;">Open Syfe Account Now</button>
+        </section>
+
+        <section>
+            <h2>AAPL Earnings & Performance</h2>
+            <p><strong>Next Earnings Date:</strong> May 2, 2026</p>
+            <p><strong>Analyst Consensus:</strong> Strong Buy <em>(Based on 35 Wall Street analysts)</em></p>
+        </section>
+
+        <section>
+            <h2>Frequently Asked Questions about Apple (AAPL)</h2>
+            <div class="faq-item">
+                <div class="faq-question">Does Apple (AAPL) pay dividends?</div>
+                <div class="faq-answer">Yes, Apple pays a quarterly cash dividend to its shareholders. The current dividend yield is approximately 0.55%.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I buy fractional shares of Apple on Syfe?</div>
+                <div class="faq-answer">Yes, Syfe allows you to buy fractional shares of US stocks, including Apple. You can start investing in AAPL with as little as $1 USD.</div>
+            </div>
+             <div class="faq-item">
+                <div class="faq-question">What are the trading fees for buying US stocks on Syfe?</div>
+                <div class="faq-answer">Syfe offers competitive pricing with 2 free trades per month, followed by a low flat fee of $1.49 USD per trade.</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Trending US Stocks on Syfe</h2>
+            <div class="trending-links">
+                <a href="#">Tesla (TSLA)</a>
+                <a href="#">Microsoft (MSFT)</a>
+                <a href="#">Nvidia (NVDA)</a>
+                <a href="#">Amazon (AMZN)</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Syfe Mockup. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
